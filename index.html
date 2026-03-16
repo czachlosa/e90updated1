@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E90 Maintenance 101</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif, sans-serif;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+
+background-image: url("bmw photo.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+color:white;
+}
+
+/* Dark overlay */
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+z-index:-1;
+}
+
+
+header{ /* Top Title */
+text-align:center;
+padding:40px 0;
+font-size:42px;
+font-weight:bold;
+}
+
+/* Bottom Section Layout */
+.bottom{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:40px;
+}
+
+.tagline{ /* Bottom Left Text */
+font-size:20px;
+}
+
+.years{
+position:absolute;
+left:50%;
+transform:translateX(-50%);
+font-size:28px;
+font-weight:500;
+}
+
+
+.start-btn{
+background:white;
+color:black;
+padding:15px 30px;
+text-decoration:none;
+font-size:18px;
+border-radius:10px;
+font-weight:bold;
+transition:0.3s;
+} /* Button */
+
+.start-btn:hover{
+background:#ddd;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+E90 Maintenance 101
+</header>
+
+<div class="years">
+2004 – 2013
+</div>
+
+<div class="bottom">
+
+<div class="tagline">
+A guide to fixing YOUR E90
+</div>
+
+<a href="Page2.html" class="start-btn">
+Get Started Here
+</a>
+
+</div>
+
+</body>
+</html>
